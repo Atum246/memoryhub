@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6366f1;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#8b5cf6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#a855f7;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="brain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e0e7ff;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#c084fc;stop-opacity:0.6" />
+      <stop offset="100%" style="stop-color:#818cf8;stop-opacity:0.3" />
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#4338ca" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="512" height="512" rx="80" fill="url(#bg)"/>
+  
+  <!-- Subtle grid pattern -->
+  <g opacity="0.08">
+    <line x1="64" y1="0" x2="64" y2="512" stroke="white" stroke-width="1"/>
+    <line x1="128" y1="0" x2="128" y2="512" stroke="white" stroke-width="1"/>
+    <line x1="192" y1="0" x2="192" y2="512" stroke="white" stroke-width="1"/>
+    <line x1="256" y1="0" x2="256" y2="512" stroke="white" stroke-width="1"/>
+    <line x1="320" y1="0" x2="320" y2="512" stroke="white" stroke-width="1"/>
+    <line x1="384" y1="0" x2="384" y2="512" stroke="white" stroke-width="1"/>
+    <line x1="448" y1="0" x2="448" y2="512" stroke="white" stroke-width="1"/>
+    <line x1="0" y1="64" x2="512" y2="64" stroke="white" stroke-width="1"/>
+    <line x1="0" y1="128" x2="512" y2="128" stroke="white" stroke-width="1"/>
+    <line x1="0" y1="192" x2="512" y2="192" stroke="white" stroke-width="1"/>
+    <line x1="0" y1="256" x2="512" y2="256" stroke="white" stroke-width="1"/>
+    <line x1="0" y1="320" x2="512" y2="320" stroke="white" stroke-width="1"/>
+    <line x1="0" y1="384" x2="512" y2="384" stroke="white" stroke-width="1"/>
+    <line x1="0" y1="448" x2="512" y2="448" stroke="white" stroke-width="1"/>
+  </g>
+  
+  <!-- Glow circle behind brain -->
+  <circle cx="256" cy="230" r="120" fill="url(#glow)"/>
+  
+  <!-- Brain icon - stylized -->
+  <g transform="translate(256, 220)" filter="url(#shadow)">
+    <!-- Left hemisphere -->
+    <path d="M-8,-80 C-60,-80 -95,-50 -95,-10 C-95,15 -80,35 -70,50 C-65,58 -68,70 -60,78 C-52,86 -35,88 -20,85 C-10,83 -5,75 -5,65 L-5,-80 Z" 
+          fill="url(#brain)" opacity="0.95"/>
+    <!-- Right hemisphere -->
+    <path d="M8,-80 C60,-80 95,-50 95,-10 C95,15 80,35 70,50 C65,58 68,70 60,78 C52,86 35,88 20,85 C10,83 5,75 5,65 L5,-80 Z" 
+          fill="url(#brain)" opacity="0.95"/>
+    <!-- Center line -->
+    <line x1="0" y1="-80" x2="0" y2="80" stroke="#6366f1" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+    <!-- Brain folds left -->
+    <path d="M-50,-40 C-40,-50 -25,-45 -30,-30" stroke="#6366f1" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.4"/>
+    <path d="M-65,0 C-55,-10 -40,-5 -45,10" stroke="#6366f1" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.4"/>
+    <path d="M-55,35 C-45,25 -30,30 -35,45" stroke="#6366f1" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.4"/>
+    <!-- Brain folds right -->
+    <path d="M50,-40 C40,-50 25,-45 30,-30" stroke="#6366f1" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.4"/>
+    <path d="M65,0 C55,-10 40,-5 45,10" stroke="#6366f1" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.4"/>
+    <path d="M55,35 C45,25 30,30 35,45" stroke="#6366f1" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.4"/>
+  </g>
+  
+  <!-- Neural network dots -->
+  <g opacity="0.7">
+    <circle cx="140" cy="150" r="4" fill="white"/>
+    <circle cx="372" cy="150" r="4" fill="white"/>
+    <circle cx="120" cy="230" r="3" fill="white"/>
+    <circle cx="392" cy="230" r="3" fill="white"/>
+    <circle cx="155" cy="310" r="4" fill="white"/>
+    <circle cx="357" cy="310" r="4" fill="white"/>
+    <!-- Connection lines -->
+    <line x1="140" y1="150" x2="175" y2="175" stroke="white" stroke-width="1" opacity="0.3"/>
+    <line x1="372" y1="150" x2="337" y2="175" stroke="white" stroke-width="1" opacity="0.3"/>
+    <line x1="120" y1="230" x2="160" y2="220" stroke="white" stroke-width="1" opacity="0.3"/>
+    <line x1="392" y1="230" x2="352" y2="220" stroke="white" stroke-width="1" opacity="0.3"/>
+    <line x1="155" y1="310" x2="195" y2="290" stroke="white" stroke-width="1" opacity="0.3"/>
+    <line x1="357" y1="310" x2="317" y2="290" stroke="white" stroke-width="1" opacity="0.3"/>
+  </g>
+  
+  <!-- MemoryHub text -->
+  <text x="256" y="380" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="52" font-weight="800" fill="white" letter-spacing="-1">
+    MemoryHub
+  </text>
+  
+  <!-- Tagline -->
+  <text x="256" y="415" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="500" fill="white" opacity="0.75" letter-spacing="3">
+    PERSISTENT MEMORY FOR AI AGENTS
+  </text>
+  
+  <!-- Bottom accent -->
+  <rect x="200" y="440" width="112" height="3" rx="1.5" fill="white" opacity="0.3"/>
+</svg>

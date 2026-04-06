@@ -1,0 +1,33 @@
+---
+name: 🐛 Bug Report
+about: Report a bug to help us improve MemoryHub
+title: "[BUG] "
+labels: bug
+assignees: ''
+
+---
+
+## 🐛 Bug Description
+A clear description of the bug.
+
+## 🔄 Steps to Reproduce
+1. 
+2. 
+3. 
+
+## ✅ Expected Behavior
+What should have happened.
+
+## ❌ Actual Behavior
+What actually happened.
+
+## 🖥️ Environment
+- **MemoryHub version**: 
+- **Python version**: 
+- **OS**: 
+- **Installation method**: pip / docker / source
+
+## 📋 Additional Context
+- Error messages / stack traces
+- Relevant logs
+- Screenshots (if applicable)

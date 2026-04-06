@@ -1,0 +1,25 @@
+---
+name: 💡 Feature Request
+about: Suggest a new feature for MemoryHub
+title: "[FEATURE] "
+labels: enhancement
+assignees: ''
+
+---
+
+## 💡 Feature Description
+A clear description of the feature you'd like.
+
+## 🎯 Use Case
+Why is this feature needed? What problem does it solve for AI agents?
+
+## 📝 Proposed Solution
+How should this work?
+
+## 🔄 Alternatives Considered
+Any alternative solutions or workarounds?
+
+## 📋 Additional Context
+- Related issues
+- Examples from other tools
+- Screenshots / mockups (if applicable)
